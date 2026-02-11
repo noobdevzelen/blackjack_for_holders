@@ -1,0 +1,24 @@
+{
+  "name": "memecoin-multiplayer-blackjack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer (up to 8 seats) blackjack rooms with holder-style verification (allowlist) and a public wins leaderboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "socket.io": "^4.7.5",
+    "nanoid": "^5.0.7",
+    "@solana/web3.js": "^1.95.2",
+    "@solana/spl-token": "^0.4.9",
+    "tweetnacl": "^1.0.3",
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
